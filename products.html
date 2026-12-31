@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products Catalog | Ganesh Enterprises — 25 Industrial Packaging &amp; Sheet SKUs</title>
+  <meta name="description" content="Browse all 25 industrial packaging products and engineering plastic sheets from Ganesh Enterprises, Pune: EPE Foam, Bubble Wrap, 3-Ply Boxes, Stretch Film, BOPP Tapes, Tilara Acrylic &amp; Lexan Polycarbonate.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="./assets/css/styles.css">
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true"><div class="scroll-progress__bar" id="scrollProgressBar"></div></div>
+
+  <!-- Floating Pill Navbar -->
+  <div class="header-overlay" id="headerOverlay">
+    <div class="top-header">
+      <div class="container top-header-inner">
+        <div class="top-header-socials">
+          <a href="https://wa.me/919850470093" target="_blank" rel="noopener noreferrer" class="top-social" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          <a href="tel:+919850470093" class="top-social" aria-label="Call"><i class="fas fa-phone-alt"></i></a>
+          <a href="mailto:ganeshent121@gmail.com" class="top-social" aria-label="Email"><i class="fas fa-envelope"></i></a>
+        </div>
+        <div class="top-header-right">
+          <a href="mailto:ganeshent121@gmail.com" class="top-header-item"><i class="fas fa-envelope"></i><span>ganeshent121@gmail.com</span></a>
+          <a href="tel:+919850470093" class="top-header-item"><i class="fas fa-phone-alt"></i><span>+91-98504 70093</span></a>
+        </div>
+      </div>
+    </div>
+    <header class="site-header" id="siteHeader">
+      <div class="container">
+        <div class="header-pill">
+          <a href="index.html" class="brand-logo" aria-label="Ganesh Enterprises Home">
+            <img src="./assets/img/logo.jpg" alt="Ganesh Enterprises" class="brand-logo__img">
+          </a>
+          <nav class="main-nav" aria-label="Primary Navigation">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="about.html" class="nav-link">About Us</a>
+            <a href="products.html" class="nav-link is-active">Products</a>
+            <a href="contact.html" class="nav-link">Contact Us</a>
+          </nav>
+          <div class="header-actions">
+            <a href="contact.html" class="btn-quote-pill">
+              <span>Get Quote</span>
+              <span class="quote-pill__circle" aria-hidden="true">↗</span>
+            </a>
+            <button type="button" class="mobile-toggle" id="mobileToggle" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Open menu">
+              <span></span><span></span><span></span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+  </div>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" hidden>
+    <div class="mobile-drawer__backdrop" id="mobileBackdrop"></div>
+    <aside class="mobile-drawer__panel" aria-label="Mobile Navigation">
+      <div class="mobile-drawer__top">
+        <img src="./assets/img/logo.jpg" alt="Ganesh Enterprises" class="mobile-drawer__logo">
+        <button type="button" class="mobile-drawer__close" id="mobileClose" aria-label="Close menu">✕</button>
+      </div>
+      <nav class="mobile-drawer__nav">
+        <a href="index.html" class="drawer-link">Home</a>
+        <a href="about.html" class="drawer-link">About Us</a>
+        <a href="products.html" class="drawer-link">Products</a>
+        <a href="contact.html" class="drawer-link">Contact Us</a>
+      </nav>
+      <div class="mobile-drawer__bottom">
+        <a href="tel:+919850470093" class="btn-pill btn-pill--red btn-pill--full">Call +91-98504 70093</a>
+        <p class="mono-label">Narhe-Dhayri Road, Pune - 411041</p>
+      </div>
+    </aside>
+  </div>
+
+  <main>
+    <section class="page-hero">
+      <img src="./assets/img/hero-bg-4.jpg" alt="" class="page-hero__bg">
+      <div class="container page-hero__inner">
+        <span class="section-tag mono-label">COMPLETE INVENTORY // 25 ITEMS</span>
+        <h1 class="page-hero__title">Our Products Catalog</h1>
+        <p class="page-hero__sub">Filter by category or click any item to inspect technical specs and send a bulk WhatsApp inquiry.</p>
+      </div>
+    </section>
+
+    <section class="catalog-page-section section-xl">
+      <div class="container">
+        <div class="catalog-filter-bar" role="tablist" aria-label="Filter products">
+          <button type="button" class="filter-btn is-active" role="tab" aria-selected="true" data-filter="all">All Products (25)</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="foam-bubble">Foam &amp; Bubble (7)</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="corrugated-paper">Corrugated &amp; Paper (5)</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="films-tapes">Films &amp; Tapes (10)</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="acrylic-lexan">Acrylic &amp; Lexan (3)</button>
+        </div>
+
+        <div class="products-catalog-grid" id="productsCatalogGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <img src="./assets/img/logo.jpg" alt="Ganesh Enterprises" class="footer-logo">
+          <p class="footer-desc">
+            Industrial packaging materials, protective foams, strapping systems, and Tilara &amp; Lexan engineering plastic sheets in Pune.
+          </p>
+          <div class="footer-socials">
+            <a href="https://wa.me/919850470093" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            <a href="tel:+919850470093" aria-label="Call"><i class="fas fa-phone"></i></a>
+            <a href="mailto:ganeshent121@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-title">Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-title">Categories</h3>
+          <ul class="footer-links">
+            <li><a href="products.html">Foam &amp; Bubble</a></li>
+            <li><a href="products.html">Corrugated &amp; Paper</a></li>
+            <li><a href="products.html">Films &amp; Tapes</a></li>
+            <li><a href="products.html">Acrylic &amp; Lexan</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-title">Pune Office</h3>
+          <ul class="footer-links">
+            <li><a href="tel:+919850470093">+91-98504 70093</a></li>
+            <li><a href="mailto:ganeshent121@gmail.com">ganeshent121@gmail.com</a></li>
+            <li><span>Opp. Vaibhavlaxmi Mandir, Nr. Khedekar Industries, Narhe-Dhayri Road, Pune - 411041</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom mono-label">
+        <span>© 2026 GANESH ENTERPRISES, PUNE. ALL RIGHTS RESERVED.</span>
+        <a href="index.html">HOME ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Spec Modal -->
+  <dialog id="productModal" class="spec-dialog" closedby="any" aria-labelledby="modalProductTitle">
+    <div class="spec-dialog__shell">
+      <button type="button" class="spec-dialog__close" id="closeProductModal" aria-label="Close product details">✕</button>
+      <div class="spec-dialog__grid">
+        <div class="spec-dialog__media"><img src="" alt="" id="modalProductImg"></div>
+        <div class="spec-dialog__info">
+          <span class="mono-label spec-dialog__meta" id="modalProductMeta"></span>
+          <h1 class="spec-dialog__title" id="modalProductTitle"></h1>
+          <p class="spec-dialog__desc" id="modalProductDesc"></p>
+          <ul class="spec-dialog__list" id="modalProductSpecs"></ul>
+          <button type="button" class="btn-pill btn-pill--red" id="modalQuoteBtn">
+            <span>Inquiry on WhatsApp</span>
+            <i class="fab fa-whatsapp" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <div class="floating-actions" aria-label="Quick Contact Actions">
+    <a href="https://wa.me/919850470093" target="_blank" rel="noopener noreferrer" class="float-btn float-btn--wa" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+    <a href="tel:+919850470093" class="float-btn float-btn--call" aria-label="Call"><i class="fas fa-phone-alt"></i></a>
+    <button type="button" class="float-btn float-btn--top" id="backToTopBtn" aria-label="Scroll to top" hidden><i class="fas fa-arrow-up"></i></button>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="./assets/js/app.js" defer></script>
+</body>
+</html>
+

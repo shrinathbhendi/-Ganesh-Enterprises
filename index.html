@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="./assets/css/styles.css">
 </head>
 <body>
   <!-- Hairline Top Scroll Progress Bar -->
@@ -44,14 +44,14 @@
       <div class="container">
         <div class="header-pill">
           <a href="#home" class="brand-logo" aria-label="Ganesh Enterprises Home">
-            <img src="./assets/logo.jpg" alt="Ganesh Enterprises" class="brand-logo__img">
+            <img src="./assets/img/logo.jpg" alt="Ganesh Enterprises" class="brand-logo__img">
           </a>
 
           <nav class="main-nav" aria-label="Primary Navigation">
-            <a href="#home" class="nav-link is-active" data-nav-section="home">Home</a>
-            <a href="#about" class="nav-link" data-nav-section="about">About Us</a>
-            <a href="#products" class="nav-link" data-nav-section="products">Products</a>
-            <a href="#contact" class="nav-link" data-nav-section="contact">Contact Us</a>
+            <a href="index.html" class="nav-link is-active">Home</a>
+            <a href="about.html" class="nav-link">About Us</a>
+            <a href="products.html" class="nav-link">Products</a>
+            <a href="contact.html" class="nav-link">Contact Us</a>
           </nav>
 
           <div class="header-actions">
@@ -82,14 +82,14 @@
     <div class="mobile-drawer__backdrop" id="mobileBackdrop"></div>
     <aside class="mobile-drawer__panel" aria-label="Mobile Navigation">
       <div class="mobile-drawer__top">
-        <img src="./assets/logo.jpg" alt="Ganesh Enterprises" class="mobile-drawer__logo">
+        <img src="./assets/img/logo.jpg" alt="Ganesh Enterprises" class="mobile-drawer__logo">
         <button type="button" class="mobile-drawer__close" id="mobileClose" aria-label="Close menu">✕</button>
       </div>
       <nav class="mobile-drawer__nav">
-        <a href="#home" class="drawer-link">Home</a>
-        <a href="#about" class="drawer-link">About</a>
-        <a href="#products" class="drawer-link">Products</a>
-        <a href="#contact" class="drawer-link">Contact</a>
+        <a href="index.html" class="drawer-link">Home</a>
+        <a href="about.html" class="drawer-link">About Us</a>
+        <a href="products.html" class="drawer-link">Products</a>
+        <a href="contact.html" class="drawer-link">Contact Us</a>
       </nav>
       <div class="mobile-drawer__bottom">
         <a href="tel:+919850470093" class="btn-pill btn-pill--red btn-pill--full">Call +91-98504 70093</a>
@@ -106,11 +106,13 @@
       <div class="hero-frame">
         <!-- Fullscreen HD Backgrounds (Synced 1:1 with Products) + Moving Round Particles -->
         <div class="hero-bg-layer" aria-hidden="true">
-          <img src="./assets/hero-bg.jpg" alt="" class="hero-bg-photo is-active">
-          <img src="./assets/hero-bg-2.jpg" alt="" class="hero-bg-photo">
-          <img src="./assets/hero-bg-3.jpg" alt="" class="hero-bg-photo">
-          <img src="./assets/hero-bg-4.jpg" alt="" class="hero-bg-photo">
+          <img src="./assets/img/hero-bg.jpg" alt="" class="hero-bg-photo is-active">
+          <img src="./assets/img/hero-bg-2.jpg" alt="" class="hero-bg-photo">
+          <img src="./assets/img/hero-bg-3.jpg" alt="" class="hero-bg-photo">
+          <img src="./assets/img/hero-bg-4.jpg" alt="" class="hero-bg-photo">
           <div class="hero-bg-scrim"></div>
+          <div class="hero-aurora-ring"></div>
+          <div class="hero-mouse-glow" id="heroMouseGlow"></div>
           <div class="hero-particles">
             <span class="p-dot p-dot--1"></span>
             <span class="p-dot p-dot--2"></span>
@@ -133,8 +135,8 @@
                 <span class="pill-dot" aria-hidden="true"></span>
                 PUNE B2B INDUSTRIAL SUPPLY
               </span>
-              <h1 class="hero-title">
-                Built To Protect. <span class="text-red">Engineered To Last.</span>
+              <h1 class="hero-title hero-title--interactive" id="heroBrandTitle">
+                Ganesh <span class="text-red">Enterprises</span>
               </h1>
               <p class="hero-sub">
                 Wholesale EPE foam rolls, anti-static bubble wrap, 3-ply corrugated boxes, BOPP tapes, and high-impact Tilara Acrylic &amp; Lexan Polycarbonate sheets.
@@ -160,10 +162,10 @@
             <div class="hero-right">
               <div class="hero-product-only" id="heroStage">
                 <div class="stage-halo" aria-hidden="true"></div>
-                <img src="./assets/hero-box-3ply.png" alt="3 Ply Corrugated Box" class="hero-product-only__img is-active">
-                <img src="./assets/hero-stretch-film.png" alt="LDPE Stretch Film Roll" class="hero-product-only__img">
-                <img src="./assets/hero-box-file.png" alt="Box File" class="hero-product-only__img">
-                <img src="./assets/hero-bopp-tape.png" alt="BOPP Brown Tape" class="hero-product-only__img">
+                <img src="./assets/img/hero-box-3ply.png" alt="3 Ply Corrugated Box" class="hero-product-only__img is-active">
+                <img src="./assets/img/hero-stretch-film.png" alt="LDPE Stretch Film Roll" class="hero-product-only__img">
+                <img src="./assets/img/hero-box-file.png" alt="Box File" class="hero-product-only__img">
+                <img src="./assets/img/hero-bopp-tape.png" alt="BOPP Brown Tape" class="hero-product-only__img">
               </div>
             </div>
           </div>
@@ -216,10 +218,10 @@
         <div class="about-media reveal-up">
           <div class="about-collage">
             <div class="about-main-photo">
-              <img src="./assets/hero-bg-2.jpg" alt="Ganesh Enterprises Pune warehouse and bulk packaging inventory" loading="lazy">
+              <img src="./assets/img/hero-bg-2.jpg" alt="Ganesh Enterprises Pune warehouse and bulk packaging inventory" loading="lazy">
             </div>
             <div class="about-inset-photo">
-              <img src="./assets/tilara-acrylic-sheet.jpg" alt="Tilara Acrylic and Engineering Plastic Sheets" loading="lazy">
+              <img src="./assets/img/tilara-acrylic-sheet.jpg" alt="Tilara Acrylic and Engineering Plastic Sheets" loading="lazy">
             </div>
             <div class="about-float-card">
               <span class="mono-label">NARHE-DHAYRI, PUNE</span>
@@ -260,13 +262,13 @@
           </div>
 
           <div class="about-cta-row">
-            <a href="#products" class="btn-pill btn-pill--red">
+            <a href="products.html" class="btn-pill btn-pill--red">
               <span>View All 25 SKUs</span>
               <i class="fas fa-arrow-right" aria-hidden="true"></i>
             </a>
-            <a href="tel:+919850470093" class="about-phone-link">
-              <i class="fas fa-phone-alt" aria-hidden="true"></i>
-              <span>+91-98504 70093</span>
+            <a href="about.html" class="about-phone-link">
+              <i class="fas fa-building" aria-hidden="true"></i>
+              <span>More About Us</span>
             </a>
           </div>
         </div>
@@ -281,9 +283,13 @@
         <div class="container">
           <div class="products-band__head reveal-up">
             <div>
-              <span class="section-tag mono-label">COMPLETE INVENTORY // 25 ITEMS</span>
-              <h2 class="section-heading section-heading--light" id="productsHeading">Our Products</h2>
+              <span class="section-tag mono-label">INDUSTRIAL CATALOG // PUNE B2B</span>
+              <h2 class="section-heading" id="productsHeading">Packaging &amp; Engineering Sheets</h2>
             </div>
+            <a href="products.html" class="btn-pill btn-pill--red">
+              <span>View Full Catalog</span>
+              <i class="fas fa-arrow-right" aria-hidden="true"></i>
+            </a>
           </div>
         </div>
 
@@ -315,55 +321,12 @@
     </section>
 
     <!-- ================================================================
-         6. SIGNATURE SHOWCASE GALLERY (boradechairs portfolio-two)
-         ================================================================ -->
-    <section class="showcase-gallery section-xl" aria-labelledby="galleryHeading">
-      <div class="container">
-        <div class="section-center reveal-up">
-          <span class="section-tag mono-label">SPECIALTY LINES</span>
-          <h2 class="section-heading" id="galleryHeading">Industrial Sheets &amp; Heavy-Duty Packaging</h2>
-        </div>
-
-        <div class="gallery-grid">
-          <div class="gallery-card reveal-up">
-            <img src="./assets/tilara-acrylic-sheet.jpg" alt="Tilara Acrylic Sheet" loading="lazy">
-            <div class="gallery-card__cap">
-              <span class="mono-label">ENGINEERING SHEET</span>
-              <h3>Tilara Acrylic Sheet</h3>
-            </div>
-          </div>
-          <div class="gallery-card reveal-up">
-            <img src="./assets/lexan-polycarbonate-sheet.jpg" alt="Lexan Polycarbonate Sheet" loading="lazy">
-            <div class="gallery-card__cap">
-              <span class="mono-label">VIRTUALLY UNBREAKABLE</span>
-              <h3>Lexan Polycarbonate Sheet</h3>
-            </div>
-          </div>
-          <div class="gallery-card reveal-up">
-            <img src="./assets/anti-static-bubble-roll.jpg" alt="Anti-Static Bubble Roll" loading="lazy">
-            <div class="gallery-card__cap">
-              <span class="mono-label">ESD PROTECTION</span>
-              <h3>Anti-Static Bubble Roll</h3>
-            </div>
-          </div>
-          <div class="gallery-card reveal-up">
-            <img src="./assets/strapping-strips.jpg" alt="Strapping Strips and Packaging Clips" loading="lazy">
-            <div class="gallery-card__cap">
-              <span class="mono-label">HEAVY TRANSIT</span>
-              <h3>PP Strapping &amp; Clips</h3>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================================================================
          7. FAQ ACCORDION (boradechairs section-lgb)
          ================================================================ -->
     <section class="faq-section section-xl" aria-labelledby="faqHeading">
       <div class="container faq-grid">
         <div class="faq-media reveal-up">
-          <img src="./assets/epe-foam-roll.jpg" alt="EPE Foam Rolls stocked in Pune" loading="lazy">
+          <img src="./assets/img/epe-foam-roll.jpg" alt="EPE Foam Rolls stocked in Pune" loading="lazy">
           <div class="faq-media__badge">
             <strong>Your Trusted Packaging Experts</strong>
             <span>Narhe-Dhayri Road, Pune</span>
@@ -397,49 +360,143 @@
     </section>
 
     <!-- ================================================================
-         8. TESTIMONIALS + 4.9 RATING (boradechairs testimonial-style-9)
+         8. TESTIMONIALS — Split Summary Left + Up/Down Rolling Reviews Right
          ================================================================ -->
     <section class="reviews-section section-xl" aria-labelledby="reviewsHeading">
-      <div class="container">
-        <div class="reviews-top reveal-up">
-          <div>
-            <span class="section-tag mono-label">CLIENT FEEDBACK</span>
-            <h2 class="section-heading" id="reviewsHeading">What Our Customers Say</h2>
-          </div>
+      <div class="container reviews-split">
+        <!-- Left Side: Summary & 4.9 Rating -->
+        <div class="reviews-summary reveal-up">
+          <span class="section-tag mono-label">CLIENT FEEDBACK</span>
+          <h2 class="section-heading" id="reviewsHeading">What Our Customers Say</h2>
+          <p class="reviews-lead">
+            Trusted by automotive ancillaries, electronics plants, fabrication workshops, and 3PL warehouses across Pune for consistent stock and on-time bulk delivery.
+          </p>
+
           <div class="rating-pill">
             <strong class="rating-score">4.9</strong>
             <div>
               <div class="rating-stars" aria-label="5 stars">★★★★★</div>
-              <span class="mono-label">PUNE B2B SUPPLIER RATING</span>
+              <span class="mono-label">500+ PUNE B2B CLIENTS</span>
             </div>
           </div>
+
+          <a href="https://wa.me/919850470093" target="_blank" rel="noopener noreferrer" class="btn-pill btn-pill--red reviews-cta">
+            <i class="fab fa-whatsapp" aria-hidden="true"></i>
+            <span>Order With Us</span>
+          </a>
         </div>
 
-        <div class="reviews-grid">
-          <article class="review-card reveal-up">
-            <div class="rating-stars">★★★★★</div>
-            <p>"Consistent EPE foam thickness and on-time delivery to our Narhe plant. Ganesh Enterprises handles our monthly packaging schedule reliably."</p>
-            <div class="review-author">
-              <strong>Operations Manager</strong>
-              <span class="mono-label">Auto Ancillary, Pune</span>
+        <!-- Right Side: Up & Down Rolling Reviews -->
+        <div class="reviews-roller" aria-label="Scrolling client testimonials">
+          <!-- Column 1: Rolls UP -->
+          <div class="roller-col roller-col--up">
+            <div class="roller-track">
+              <article class="review-card">
+                <div class="rating-stars">★★★★★</div>
+                <p>"Consistent EPE foam thickness and on-time delivery to our Narhe plant. Ganesh Enterprises handles our monthly packaging schedule reliably."</p>
+                <div class="review-author">
+                  <strong>Operations Manager</strong>
+                  <span class="mono-label">Auto Ancillary, Pune</span>
+                </div>
+              </article>
+              <article class="review-card">
+                <div class="rating-stars">★★★★★</div>
+                <p>"We source Lexan Polycarbonate and Tilara Acrylic sheets for CNC machine enclosures. Always genuine stock and fair wholesale pricing."</p>
+                <div class="review-author">
+                  <strong>Procurement Lead</strong>
+                  <span class="mono-label">Fabrication Unit, Bhosari</span>
+                </div>
+              </article>
+              <article class="review-card">
+                <div class="rating-stars">★★★★★</div>
+                <p>"Pink anti-static bubble rolls, BOPP tapes, and 3-ply boxes arrived on short notice. Quick response on phone and WhatsApp."</p>
+                <div class="review-author">
+                  <strong>Warehouse Head</strong>
+                  <span class="mono-label">Electronics Plant, Chakan</span>
+                </div>
+              </article>
+              <!-- Duplicate for seamless infinite loop -->
+              <article class="review-card" aria-hidden="true">
+                <div class="rating-stars">★★★★★</div>
+                <p>"Consistent EPE foam thickness and on-time delivery to our Narhe plant. Ganesh Enterprises handles our monthly packaging schedule reliably."</p>
+                <div class="review-author">
+                  <strong>Operations Manager</strong>
+                  <span class="mono-label">Auto Ancillary, Pune</span>
+                </div>
+              </article>
+              <article class="review-card" aria-hidden="true">
+                <div class="rating-stars">★★★★★</div>
+                <p>"We source Lexan Polycarbonate and Tilara Acrylic sheets for CNC machine enclosures. Always genuine stock and fair wholesale pricing."</p>
+                <div class="review-author">
+                  <strong>Procurement Lead</strong>
+                  <span class="mono-label">Fabrication Unit, Bhosari</span>
+                </div>
+              </article>
+              <article class="review-card" aria-hidden="true">
+                <div class="rating-stars">★★★★★</div>
+                <p>"Pink anti-static bubble rolls, BOPP tapes, and 3-ply boxes arrived on short notice. Quick response on phone and WhatsApp."</p>
+                <div class="review-author">
+                  <strong>Warehouse Head</strong>
+                  <span class="mono-label">Electronics Plant, Chakan</span>
+                </div>
+              </article>
             </div>
-          </article>
-          <article class="review-card reveal-up">
-            <div class="rating-stars">★★★★★</div>
-            <p>"We source Lexan Polycarbonate and Tilara Acrylic sheets for CNC machine enclosures. Always genuine stock and fair wholesale pricing."</p>
-            <div class="review-author">
-              <strong>Procurement Lead</strong>
-              <span class="mono-label">Fabrication Unit, Bhosari</span>
+          </div>
+
+          <!-- Column 2: Rolls DOWN -->
+          <div class="roller-col roller-col--down">
+            <div class="roller-track">
+              <article class="review-card">
+                <div class="rating-stars">★★★★★</div>
+                <p>"High-cling LDPE stretch film and 6-inch mini rolls cut our pallet wrapping time in half. Zero transit damage so far."</p>
+                <div class="review-author">
+                  <strong>Dispatch Supervisor</strong>
+                  <span class="mono-label">Logistics Hub, Pimpri</span>
+                </div>
+              </article>
+              <article class="review-card">
+                <div class="rating-stars">★★★★★</div>
+                <p>"Bundling JK Copier A4 paper and box files along with our factory tape &amp; strapping orders saves our purchase team huge time."</p>
+                <div class="review-author">
+                  <strong>Admin &amp; Purchase</strong>
+                  <span class="mono-label">Engineering Co., Dhayri</span>
+                </div>
+              </article>
+              <article class="review-card">
+                <div class="rating-stars">★★★★★</div>
+                <p>"Great quality angle boards, PP strapping strips, and metal clips for our heavy export crates. Highly recommended in Pune."</p>
+                <div class="review-author">
+                  <strong>Export Packaging Lead</strong>
+                  <span class="mono-label">Industrial OEM, Ranjangaon</span>
+                </div>
+              </article>
+              <!-- Duplicate for seamless infinite loop -->
+              <article class="review-card" aria-hidden="true">
+                <div class="rating-stars">★★★★★</div>
+                <p>"High-cling LDPE stretch film and 6-inch mini rolls cut our pallet wrapping time in half. Zero transit damage so far."</p>
+                <div class="review-author">
+                  <strong>Dispatch Supervisor</strong>
+                  <span class="mono-label">Logistics Hub, Pimpri</span>
+                </div>
+              </article>
+              <article class="review-card" aria-hidden="true">
+                <div class="rating-stars">★★★★★</div>
+                <p>"Bundling JK Copier A4 paper and box files along with our factory tape &amp; strapping orders saves our purchase team huge time."</p>
+                <div class="review-author">
+                  <strong>Admin &amp; Purchase</strong>
+                  <span class="mono-label">Engineering Co., Dhayri</span>
+                </div>
+              </article>
+              <article class="review-card" aria-hidden="true">
+                <div class="rating-stars">★★★★★</div>
+                <p>"Great quality angle boards, PP strapping strips, and metal clips for our heavy export crates. Highly recommended in Pune."</p>
+                <div class="review-author">
+                  <strong>Export Packaging Lead</strong>
+                  <span class="mono-label">Industrial OEM, Ranjangaon</span>
+                </div>
+              </article>
             </div>
-          </article>
-          <article class="review-card reveal-up">
-            <div class="rating-stars">★★★★★</div>
-            <p>"Pink anti-static bubble rolls, BOPP tapes, and 3-ply boxes arrived on short notice. Quick response on phone and WhatsApp."</p>
-            <div class="review-author">
-              <strong>Warehouse Head</strong>
-              <span class="mono-label">Electronics Plant, Chakan</span>
-            </div>
-          </article>
+          </div>
         </div>
       </div>
     </section>
@@ -452,7 +509,7 @@
     <div class="container">
       <div class="footer-grid">
         <div class="footer-col">
-          <img src="./assets/logo.jpg" alt="Ganesh Enterprises" class="footer-logo">
+          <img src="./assets/img/logo.jpg" alt="Ganesh Enterprises" class="footer-logo">
           <p class="footer-desc">
             Industrial packaging materials, protective foams, strapping systems, and Tilara &amp; Lexan engineering plastic sheets in Pune.
           </p>
@@ -466,20 +523,20 @@
         <div class="footer-col">
           <h3 class="footer-title">Quick Links</h3>
           <ul class="footer-links">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#products">Products</a></li>
-            <li><a href="#contact">Contact</a></li>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
           </ul>
         </div>
 
         <div class="footer-col">
           <h3 class="footer-title">Categories</h3>
           <ul class="footer-links">
-            <li><a href="#products" data-nav-filter="foam-bubble">Foam &amp; Bubble</a></li>
-            <li><a href="#products" data-nav-filter="corrugated-paper">Corrugated &amp; Paper</a></li>
-            <li><a href="#products" data-nav-filter="films-tapes">Films &amp; Tapes</a></li>
-            <li><a href="#products" data-nav-filter="acrylic-lexan">Acrylic &amp; Lexan</a></li>
+            <li><a href="products.html">Foam &amp; Bubble</a></li>
+            <li><a href="products.html">Corrugated &amp; Paper</a></li>
+            <li><a href="products.html">Films &amp; Tapes</a></li>
+            <li><a href="products.html">Acrylic &amp; Lexan</a></li>
           </ul>
         </div>
 
@@ -538,6 +595,6 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
   <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js" defer></script>
-  <script src="app.js" defer></script>
+  <script src="./assets/js/app.js" defer></script>
 </body>
 </html>
